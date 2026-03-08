@@ -7,7 +7,7 @@ public class decision_making {
             System.out.println("Eligible to vote");
         }
         else{
-            System.out.println()
+            System.out.println("not eligible for vote");
         }
     }
     
